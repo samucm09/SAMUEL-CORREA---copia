@@ -1,0 +1,107 @@
+body{
+    /* selecciona todo el cuerpo de la pagina. 
+    todo lo que escribamos aca va a afectar TODA la pagina */
+    background-color: beige;
+    /* color del fondo de toda la pagina */
+    font-family: Arial, Helvetica, sans-serif;
+    /* tipo de letra que va a usar en toda la pagina */
+    text-align: center;
+    /* alinear todo el texto al centro */
+    margin: 0;
+    /* espacios alrededor de cada pagina(0 para quitar bordes) */
+    padding: 20px;
+    /* espacio interno. 20 pixeles de espacio alrededor del contenido  */
+}
+
+h1{
+    color: goldenrod;
+    /* color del texto */
+    font-size: 40px;
+    /* tamaño de la letra */
+    border-bottom: 3px solid gold;
+    /* lidea debajo del titulo de 3 pixeles de grosor y color dorado */
+    padding-bottom: 10px;
+    /* espacio entre texto y linea */
+}
+
+h2{
+    color: darkgoldenrod;
+    font-size: 28px;
+    margin-top: 30px;
+    /* espacio arriba de cada subtitulo */
+
+}
+
+p{
+    font-size: 18px;
+    color: chocolate;
+    line-height: 1.5;
+    /* espacio entre lineas */
+}
+
+ul{
+    /* LISTA ORDENADA */
+    display: inline-block;
+    /* la lista se comporte como un bloque en linea */
+    text-align: left;
+    /* el texto dentro de la lista va a la izquierda */
+    background-color: white;
+    /* fondo de la lista sea blanco */
+    padding: 20px;
+    border-radius: 15px;
+    /* esquinas redondeadas */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+li{
+    font-size: 18px;
+    margin: 10px 0;
+    /* Espacio arriba y abajo de cada elemento */
+}
+a{
+    /* Todos los links */
+    display: inline-block;
+    /* Para poder ponerle margenes */
+    color: peru;
+    text-decoration: none;
+    /* Quitar el subrayado */
+    font-size: 18px;
+    margin: 10px;
+    /* espacio alrededor del enlace */
+    background-color: burlywood;
+    border-radius: 20px;
+    /* bordes redondeados */
+
+}
+a:hover{
+    /* cuando el mouse pasa por el link va a tener un efecto */
+    background-color: moccasin;
+    transform: scale(1.05);
+    /* se agranda un poquito */
+}
+img{
+    border-radius: 50%;
+    /* hace que la imagen sea un circulo */
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    /* la imagen se adapta sin deformarse */
+    border: 4px solid white;
+    /* borde blanco alrededor */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    margin: 20px;
+}
+button{
+    background-color: rgb(200, 150, 150);
+    color: rgb(235, 213, 171);
+    font-size: 18px;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    /* cursor cambia a manito */
+    transition: all 0.3 ease;
+}
+button:hover{
+    background-color: rgb(230, 170, 170);
+    transform: scale(1.05);
+}

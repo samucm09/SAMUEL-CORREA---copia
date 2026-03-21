@@ -1,0 +1,68 @@
+<!--le dice al navegador que esto es una pagina web
+    SIEMPRE va al inicio de una pagina HTML
+-->
+<!DOCTYPE html>
+
+
+
+<!--html es la etiqueta que ENCIERRA toda la pagina
+ lang="es" le dice al navegador que el contenido esta en español
+-->
+<html lang="es">
+<head>
+    <!--el head es la "cabeza" de la pagina.
+    aqui va la informacion IMPORTANTE que No se ve
+    en la pantalla,como el titulo de la pestaña-->
+
+    <meta charset="UTF-8">
+    <!-- UTF-8 PERMITE usar eltras con acentos 
+    y la letra ñ. sin esto los acentos no funcionan
+    bien -->
+    <tittle>Mi primera pagina web</tittle>
+    <!-- Es el texto que aparece en la PESTAÑA del NAVEGADOR -->
+     <link rel="stylesheet" href="style.css">
+    <!-- Conectando este archivo HTML con el
+      archivo CSS que tiene el nombre 
+      style.css,href indica donde esta el archivo -->
+</head>
+
+<body>
+    <!-- Es el cuerpo de la pagina.TODO lo que esta aqui DENTRO es lo que el usuario VE en su panatalla -->
+    <h1>!HOLA¡ Soy Samuel Correa</h1>
+    <!-- h1: Es el titulo PRINCIPAL de la pagina
+    solo debe haber UNO por pagina -->
+    <P> Bienvenido a mi primera pagina web.
+        Estoy aprendiendo a programar</P>
+        <!-- Es un parrafo de texto -->
+        <img src="IMAGENES/descarga (1).jfif" 
+        alt="Mi foto personal" width="200">
+        <!-- Insertamos una imagen en la pagina
+        src: la RUTA donde esta la imagen
+        alt:texto que se muestra si la iagen no carga
+        width:ancho de la imagen en pixeles -->
+        <h2>Mis hobbies favoritos</h2>
+        <!-- h2 es un subtitulo(menos importante que el h1 t mas importante que el h3) -->
+         <ul>
+            <!-- Lista no ordenada(con viñeta)
+            dentro van los elementos de la lista li -->
+            <li>salir con mis amigos</li>
+            <li>ver peliculas</li>
+            <li>dormir</li>
+         </ul>
+         <h2> Mis redes sociales </h2>
+         <!-- poner link de cuenta GitHub -->
+        <br>
+        <!-- salto de linea(es como un enter) -->
+         <a href="https://www.instagram.com/s_correa._?igsh=MWxmdzdiNTdqMTZiYg==">Mi instagram</a>
+        <button onclick="saludar()">Haz click aquí</button>
+    
+         <!-- Crea un botón y al hacer click llama en javascript
+        a la funcion saludar() -->
+        <button onclick="Preguntarnombre()">Tu nombre</button>
+        <script src="script.js"></script>
+         <!-- llama al archivo script.js y se pone al final para que primero
+         cargue la parte visual de la pagina -->
+
+
+</body>
+</html>
